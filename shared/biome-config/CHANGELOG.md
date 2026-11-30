@@ -1,5 +1,11 @@
 # @shared/biome-config
 
+## 0.0.42
+
+### Patch Changes
+
+- [#356](https://github.com/YutaUra/firestore-emulator/pull/356) [`e0a69e2`](https://github.com/YutaUra/firestore-emulator/commit/e0a69e2351c63e3f7737e82d9652868e820e44d6) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update dependency @biomejs/biome to v2.6.9
+
 ## 0.0.41
 
 ### Patch Changes
